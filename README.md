@@ -40,20 +40,12 @@
       </a>
     </td>
     <td width="150" align="center">
-      <a href="https://github.com/pwnedroot">
-        <img src="https://avatars.githubusercontent.com/u/176189052?v=4" width="50" />
-        <br />
-        pwnedroot
-      </a>
-    </td>
-    <td width="150" align="center">
       <a href="https://github.com/nullptrException100">
         <img src="https://avatars.githubusercontent.com/u/156743576?v=4" width="50" />
         <br />
         nullptrException100
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/seniorvuejsdeveloper">
         <img src="https://avatars.githubusercontent.com/u/147451557?v=4" width="50" />
@@ -61,6 +53,7 @@
         seniorvuejsdeveloper
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/D4Fi">
         <img src="https://avatars.githubusercontent.com/u/139288494?v=4" width="50" />
@@ -87,6 +80,13 @@
         <img src="https://avatars.githubusercontent.com/u/126200245?v=4" width="50" />
         <br />
         S4IL21
+      </a>
+    </td>
+    <td width="150" align="center">
+      <a href="https://github.com/Nai64">
+        <img src="https://avatars.githubusercontent.com/u/122532548?v=4" width="50" />
+        <br />
+        Nai64
       </a>
     </td>
   </tr><tr>
