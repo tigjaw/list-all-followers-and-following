@@ -14,7 +14,7 @@
 | -- | -- | -- | -- | -- |
 | Joshua W. | Software Engineer | Content Creator | - | West Midlands, UK | - |
 
-## Followers <kbd>54</kbd>
+## Followers <kbd>55</kbd>
 
 <table>
   <tr>
@@ -357,6 +357,13 @@
       </a>
     </td>
     <td width="150" align="center">
+      <a href="https://github.com/Kwynto">
+        <img src="https://avatars.githubusercontent.com/u/31433211?v=4" width="50" />
+        <br />
+        Kwynto
+      </a>
+    </td>
+    <td width="150" align="center">
       <a href="https://github.com/djvelimir">
         <img src="https://avatars.githubusercontent.com/u/20823832?v=4" width="50" />
         <br />
@@ -370,6 +377,7 @@
         IDouble
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/mdhachem">
         <img src="https://avatars.githubusercontent.com/u/18026408?v=4" width="50" />
@@ -377,7 +385,6 @@
         mdhachem
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/mustafacagri">
         <img src="https://avatars.githubusercontent.com/u/7488394?v=4" width="50" />
@@ -405,8 +412,6 @@
         <br />
         kenjinote
       </a>
-    </td>
-    <td width="150" align="center">
     </td>
   </tr>
 </table>
