@@ -14,7 +14,7 @@
 | -- | -- | -- | -- | -- |
 | Joshua W. | Software Engineer | Content Creator | - | West Midlands, UK | - |
 
-## Followers <kbd>55</kbd>
+## Followers <kbd>56</kbd>
 
 <table>
   <tr>
@@ -386,6 +386,13 @@
       </a>
     </td>
     <td width="150" align="center">
+      <a href="https://github.com/SeismicNG">
+        <img src="https://avatars.githubusercontent.com/u/17460692?v=4" width="50" />
+        <br />
+        SeismicNG
+      </a>
+    </td>
+    <td width="150" align="center">
       <a href="https://github.com/mustafacagri">
         <img src="https://avatars.githubusercontent.com/u/7488394?v=4" width="50" />
         <br />
@@ -406,12 +413,21 @@
         gamemann
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/kenjinote">
         <img src="https://avatars.githubusercontent.com/u/2605401?v=4" width="50" />
         <br />
         kenjinote
       </a>
+    </td>
+    <td width="150" align="center">
+    </td>
+    <td width="150" align="center">
+    </td>
+    <td width="150" align="center">
+    </td>
+    <td width="150" align="center">
     </td>
   </tr>
 </table>
