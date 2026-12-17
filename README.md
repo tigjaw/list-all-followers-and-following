@@ -14,7 +14,7 @@
 | -- | -- | -- | -- | -- |
 | Joshua W. | Software Engineer | Content Creator | - | West Midlands, UK | - |
 
-## Followers <kbd>54</kbd>
+## Followers <kbd>53</kbd>
 
 <table>
   <tr>
@@ -379,13 +379,6 @@
     </td>
   </tr><tr>
     <td width="150" align="center">
-      <a href="https://github.com/mustafacagri">
-        <img src="https://avatars.githubusercontent.com/u/7488394?v=4" width="50" />
-        <br />
-        mustafacagri
-      </a>
-    </td>
-    <td width="150" align="center">
       <a href="https://github.com/vivekweb2013">
         <img src="https://avatars.githubusercontent.com/u/7036736?v=4" width="50" />
         <br />
@@ -405,6 +398,8 @@
         <br />
         kenjinote
       </a>
+    </td>
+    <td width="150" align="center">
     </td>
     <td width="150" align="center">
     </td>
