@@ -14,38 +14,10 @@
 | -- | -- | -- | -- | -- |
 | Joshua W. | Software Engineer | Content Creator | - | West Midlands, UK | - |
 
-## Followers <kbd>57</kbd>
+## Followers <kbd>52</kbd>
 
 <table>
   <tr>
-    <td width="150" align="center">
-      <a href="https://github.com/fernandorototech">
-        <img src="https://avatars.githubusercontent.com/u/356884002?v=4" width="50" />
-        <br />
-        fernandorototech
-      </a>
-    </td>
-    <td width="150" align="center">
-      <a href="https://github.com/matrizsistemas18">
-        <img src="https://avatars.githubusercontent.com/u/349165492?v=4" width="50" />
-        <br />
-        matrizsistemas18
-      </a>
-    </td>
-    <td width="150" align="center">
-      <a href="https://github.com/agenciabesouro">
-        <img src="https://avatars.githubusercontent.com/u/348744769?v=4" width="50" />
-        <br />
-        agenciabesouro
-      </a>
-    </td>
-    <td width="150" align="center">
-      <a href="https://github.com/pivotecia">
-        <img src="https://avatars.githubusercontent.com/u/345920645?v=4" width="50" />
-        <br />
-        pivotecia
-      </a>
-    </td>
     <td width="150" align="center">
       <a href="https://github.com/sphinxzerd">
         <img src="https://avatars.githubusercontent.com/u/228416926?v=4" width="50" />
@@ -53,7 +25,6 @@
         sphinxzerd
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/uhsr">
         <img src="https://avatars.githubusercontent.com/u/220242888?v=4" width="50" />
@@ -82,6 +53,7 @@
         seniorvuejsdeveloper
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/D4Fi">
         <img src="https://avatars.githubusercontent.com/u/139288494?v=4" width="50" />
@@ -89,7 +61,6 @@
         D4Fi
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/alexica32">
         <img src="https://avatars.githubusercontent.com/u/129276251?v=4" width="50" />
@@ -118,6 +89,7 @@
         Grukur
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/rahuloraj">
         <img src="https://avatars.githubusercontent.com/u/119727688?v=4" width="50" />
@@ -125,7 +97,6 @@
         rahuloraj
       </a>
     </td>
-  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/Nathanage3">
         <img src="https://avatars.githubusercontent.com/u/118963179?v=4" width="50" />
@@ -154,19 +125,12 @@
         zdeiby
       </a>
     </td>
+  </tr><tr>
     <td width="150" align="center">
       <a href="https://github.com/StackOverflowChad">
         <img src="https://avatars.githubusercontent.com/u/105970019?v=4" width="50" />
         <br />
         StackOverflowChad
-      </a>
-    </td>
-  </tr><tr>
-    <td width="150" align="center">
-      <a href="https://github.com/joestarChan">
-        <img src="https://avatars.githubusercontent.com/u/105496335?v=4" width="50" />
-        <br />
-        joestarChan
       </a>
     </td>
     <td width="150" align="center">
